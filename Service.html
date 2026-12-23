@@ -1,0 +1,263 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Repair Services | NR Enterprises</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+body{
+  font-family:Arial,sans-serif;
+  background:#f1f5fa;
+  color:#172b45;
+}
+header{
+  background:#071b35;
+  color:white;
+  padding:18px 6%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:12px;
+}
+.logo{
+  font-size:24px;
+  font-weight:bold;
+}
+.logo span{color:#ffb52e}
+.back{
+  color:white;
+  text-decoration:none;
+  background:#075b91;
+  padding:10px 17px;
+  border-radius:6px;
+}
+.hero{
+  background:linear-gradient(120deg,#071b35,#0877ae);
+  color:white;
+  padding:45px 7%;
+  text-align:center;
+}
+.hero .big-icon{
+  font-size:65px;
+  display:inline-block;
+  animation:float 2.5s infinite ease-in-out;
+}
+@keyframes float{
+  50%{transform:translateY(-12px)}
+}
+.hero h1{
+  font-size:34px;
+  margin:12px 0;
+}
+.hero p{
+  color:#e0efff;
+  line-height:1.6;
+}
+.container{
+  padding:40px 7%;
+}
+.heading{
+  text-align:center;
+  margin-bottom:28px;
+  font-size:27px;
+}
+.works{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+.work{
+  background:white;
+  padding:23px 18px;
+  border-radius:12px;
+  text-align:center;
+  box-shadow:0 5px 18px #102d5015;
+  border:1px solid #e4ebf3;
+  transition:.25s;
+}
+.work:hover{
+  transform:translateY(-6px);
+}
+.work .icon{
+  font-size:42px;
+  margin-bottom:13px;
+}
+.work h3{
+  font-size:18px;
+  margin-bottom:10px;
+}
+.work p{
+  color:#66758a;
+  font-size:14px;
+  line-height:1.5;
+  min-height:42px;
+}
+.wa{
+  display:inline-block;
+  margin-top:17px;
+  background:#20b96b;
+  color:white;
+  padding:11px 16px;
+  border-radius:6px;
+  text-decoration:none;
+  font-size:14px;
+  font-weight:bold;
+}
+.wa:hover{background:#119653}
+.contact{
+  background:#071b35;
+  color:white;
+  text-align:center;
+  padding:30px 15px;
+  line-height:2;
+}
+.contact a{
+  color:#ffbd45;
+}
+footer{
+  background:#041326;
+  color:#bdcbd9;
+  text-align:center;
+  padding:15px;
+  font-size:13px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">NR <span>ENTERPRISES</span></div>
+  <a class="back" href="index.html">← Back to Home</a>
+</header>
+
+<div class="hero">
+  <div class="big-icon" id="mainIcon">🛠️</div>
+  <h1 id="pageTitle">Our Repair Services</h1>
+  <p>Professional service | 30+ Years Experience | Affordable Prices</p>
+</div>
+
+<main class="container">
+  <h2 class="heading">Available Repair Works</h2>
+  <div class="works" id="works"></div>
+</main>
+
+<section class="contact">
+  <h2>Need Help?</h2>
+  <p>NR Enterprises | Proprietor: Nalband Rizwan</p>
+  <p>📞 +91 9704203345</p>
+  <p>📍 Chinmaya Nagar 4th Cross, JNTU Road, Anantapur</p>
+  <a href="tel:+919704203345">Call Now</a>
+</section>
+
+<footer>
+  © 2026 NR Enterprises. All Rights Reserved.
+</footer>
+
+<script>
+const phone = "919704203345";
+
+const services = {
+  ac: {
+    title: "Air Conditioner Repair Services",
+    icon: "❄️",
+    works: [
+      ["🔧","AC General Service","Cleaning and routine maintenance"],
+      ["❄️","AC Gas Filling","Gas checking and refilling"],
+      ["⚙️","AC Installation","New AC installation"],
+      ["🛠️","AC Uninstallation","Safe removal of AC units"],
+      ["💧","Water Leakage Repair","Drainage and water leakage problems"],
+      ["🌬️","Cooling Problem Repair","AC not cooling properly"],
+      ["🔌","Electrical Repair","AC wiring and electrical faults"],
+      ["🌀","Compressor Repair","Compressor fault diagnosis and repair"],
+      ["📟","PCB Repair","AC circuit board troubleshooting"],
+      ["🔩","AC Parts Replacement","Repair and replacement of faulty parts"]
+    ]
+  },
+
+  fridge: {
+    title: "Refrigerator Repair Services",
+    icon: "🧊",
+    works: [
+      ["❄️","Cooling Problem","Refrigerator not cooling properly"],
+      ["🧊","Freezer Repair","Freezer and ice formation problems"],
+      ["💨","Gas Filling","Refrigerator gas checking and refilling"],
+      ["⚙️","Compressor Repair","Compressor checking and repair"],
+      ["🌡️","Thermostat Repair","Temperature control problems"],
+      ["💧","Water Leakage","Drainage and water leakage repair"],
+      ["🔌","Electrical Repair","Wiring and electrical problems"],
+      ["📟","PCB Repair","Electronic board troubleshooting"],
+      ["🚪","Door & Gasket Repair","Door seal and closing problems"],
+      ["🔩","Parts Replacement","Replacement of faulty components"]
+    ]
+  },
+
+  washer: {
+    title: "Washing Machine Repair Services",
+    icon: "🧺",
+    works: [
+      ["💧","Water Inlet Problem","Water not entering the machine"],
+      ["🚿","Drainage Problem","Water not draining properly"],
+      ["🔄","Spin Problem","Drum not spinning properly"],
+      ["⚙️","Motor Repair","Motor checking and repair"],
+      ["🔌","Electrical Repair","Wiring and electrical faults"],
+      ["📟","PCB Repair","Electronic board troubleshooting"],
+      ["🫧","Cleaning & Servicing","Machine cleaning and maintenance"],
+      ["🔩","Drum Repair","Drum and bearing problems"],
+      ["🚪","Door Lock Repair","Door lock and lid problems"],
+      ["🛠️","Installation","Washing machine installation"]
+    ]
+  }
+};
+
+const params = new URLSearchParams(window.location.search);
+const selected = params.get("service") || "ac";
+const data = services[selected] || services.ac;
+
+document.getElementById("mainIcon").textContent = data.icon;
+document.getElementById("pageTitle").textContent = data.title;
+document.title = data.title + " | NR Enterprises";
+
+const worksContainer = document.getElementById("works");
+
+data.works.forEach(function(work){
+  const message = "Hello NR Enterprises, I need " +
+    work[1] + " for my " + data.title +
+    ". Please share details.";
+
+  const card = document.createElement("div");
+  card.className = "work";
+
+  const icon = document.createElement("div");
+  icon.className = "icon";
+  icon.textContent = work[0];
+
+  const heading = document.createElement("h3");
+  heading.textContent = work[1];
+
+  const description = document.createElement("p");
+  description.textContent = work[2];
+
+  const link = document.createElement("a");
+  link.className = "wa";
+  link.textContent = "WhatsApp Enquiry";
+  link.href = "https://wa.me/" + phone +
+    "?text=" + encodeURIComponent(message);
+  link.target = "_blank";
+  link.rel = "noopener";
+
+  card.append(icon, heading, description, link);
+  worksContainer.appendChild(card);
+});
+</script>
+
+</body>
+</html>
