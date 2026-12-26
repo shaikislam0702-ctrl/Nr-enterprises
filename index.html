@@ -1,52 +1,323 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NR Enterprises | Appliance Repair Services</title>
+<title>NR Enterprises | AC, Refrigerator & Washing Machine Repair</title>
+<meta name="description" content="NR Enterprises - Professional AC, refrigerator and washing machine repair services in Anantapur. 30+ years of experience.">
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Arial,sans-serif;background:#f5f8fc;color:#17243a}
-header{background:#071b35;color:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
-.logo{font-size:25px;font-weight:bold}
-.logo span{color:#ffb52e}
-nav a{color:white;text-decoration:none;margin-left:18px;font-size:14px}
-.hero{background:linear-gradient(120deg,#071b35,#075b91);color:white;padding:65px 7%;display:flex;align-items:center;justify-content:space-between;gap:25px;flex-wrap:wrap;overflow:hidden}
-.hero-text{max-width:570px}
-.hero h1{font-size:40px;line-height:1.2;margin-bottom:18px}
-.hero h1 span{color:#ffbd45}
-.hero p{font-size:17px;line-height:1.7;color:#e0edfa}
-.hero-art{font-size:100px;animation:float 3s ease-in-out infinite}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
-.btn{display:inline-block;padding:13px 22px;border-radius:7px;text-decoration:none;font-weight:bold;margin:20px 8px 0 0}
-.call{background:#ffb52e;color:#14243b}
-.whatsapp{background:#20b96b;color:white}
-section{padding:48px 7%}
-.heading{text-align:center;font-size:29px;margin-bottom:12px;color:#09284b}
-.sub{text-align:center;color:#617087;margin-bottom:30px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
-.card{background:white;padding:25px 20px;border-radius:14px;text-align:center;box-shadow:0 5px 22px #102d5012;border:1px solid #e5edf5;transition:.25s}
-.card:hover{transform:translateY(-7px);box-shadow:0 12px 25px #102d5020}
-.icon{font-size:58px;margin-bottom:14px}
-.card h3{font-size:21px;margin-bottom:10px;color:#09284b}
-.card p{color:#65748a;line-height:1.5;font-size:14px}
-.details{display:inline-block;margin-top:18px;background:#075b91;color:white;padding:11px 23px;border-radius:6px;text-decoration:none;font-weight:bold}
-.about{background:#eaf2fa;text-align:center}
-.about p{max-width:750px;margin:12px auto;line-height:1.8;color:#53647a}
-.features{display:flex;justify-content:center;gap:15px;flex-wrap:wrap;margin-top:22px}
-.feature{background:white;padding:15px 20px;border-radius:9px;font-weight:bold;color:#12385e}
-.contact{background:#071b35;color:white;text-align:center}
-.contact h2{color:white}
-.contact p{margin:12px 0;color:#d6e3f1;line-height:1.7}
-footer{background:#041326;color:#b9c7d8;text-align:center;padding:18px;font-size:13px}
-@media(max-width:600px){.hero h1{font-size:32px}nav a{margin-left:8px}.hero{padding:48px 6%}.hero-art{font-size:75px}}
+:root {
+  --navy:#082747;
+  --blue:#087dbb;
+  --cyan:#20bfcb;
+  --light:#eef7fb;
+  --white:#ffffff;
+  --text:#23364a;
+}
+* { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; }
+body {
+  font-family:Arial,Helvetica,sans-serif;
+  background:#f4f8fb;
+  color:var(--text);
+  line-height:1.6;
+}
+a { text-decoration:none; }
+header {
+  background:var(--navy);
+  color:white;
+  padding:14px 6%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+  flex-wrap:wrap;
+}
+.brand {
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.brand-symbol {
+  display:flex;
+  gap:4px;
+  font-size:25px;
+  color:var(--cyan);
+}
+.brand h1 {
+  font-size:25px;
+  letter-spacing:2px;
+  line-height:1.1;
+}
+.brand small {
+  display:block;
+  color:#b9eaf0;
+  font-size:10px;
+  letter-spacing:2px;
+  margin-top:4px;
+}
+nav {
+  display:flex;
+  gap:20px;
+  flex-wrap:wrap;
+}
+nav a {
+  color:white;
+  font-size:14px;
+  font-weight:bold;
+}
+nav a:hover { color:var(--cyan); }
+
+.hero {
+  background:linear-gradient(120deg,#082747,#075d91 65%,#10a9b9);
+  color:white;
+  padding:75px 7%;
+  display:grid;
+  grid-template-columns:1.2fr 1fr;
+  align-items:center;
+  gap:35px;
+  min-height:440px;
+}
+.hero-tag {
+  color:#8ff3f1;
+  font-weight:bold;
+  letter-spacing:2px;
+  font-size:13px;
+}
+.hero h2 {
+  font-size:clamp(34px,5vw,56px);
+  line-height:1.12;
+  margin:15px 0;
+}
+.hero h2 span { color:#68e5e6; }
+.hero p {
+  color:#e0f3fa;
+  max-width:570px;
+  font-size:17px;
+}
+.hero-buttons {
+  display:flex;
+  gap:13px;
+  flex-wrap:wrap;
+  margin-top:27px;
+}
+.btn {
+  display:inline-block;
+  padding:13px 22px;
+  border-radius:7px;
+  font-weight:bold;
+  transition:.2s;
+}
+.btn:hover { transform:translateY(-3px); }
+.btn-call { background:white; color:var(--navy); }
+.btn-wa { background:#16b978; color:white; }
+.hero-art {
+  min-height:250px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  border:1px solid #ffffff45;
+  border-radius:22px;
+  background:#ffffff12;
+  padding:25px;
+}
+.hero-art strong {
+  display:block;
+  font-size:27px;
+  color:#a8f6f2;
+}
+.hero-art span {
+  display:block;
+  font-size:15px;
+  color:white;
+  margin-top:8px;
+}
+.trust {
+  background:white;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  padding:22px 6%;
+  gap:15px;
+  text-align:center;
+  box-shadow:0 5px 20px #0827470d;
+}
+.trust strong {
+  display:block;
+  color:var(--blue);
+  font-size:23px;
+}
+.trust span { font-size:13px; color:#607487; }
+
+section { padding:65px 7%; }
+.section-heading {
+  text-align:center;
+  margin-bottom:35px;
+}
+.section-heading h2 {
+  color:var(--navy);
+  font-size:32px;
+}
+.section-heading p {
+  color:#6b7e8e;
+  margin-top:8px;
+}
+.services {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:24px;
+}
+.service-card {
+  background:white;
+  border-radius:15px;
+  overflow:hidden;
+  box-shadow:0 8px 28px #08274712;
+  border:1px solid #e2edf3;
+  transition:.25s;
+}
+.service-card:hover {
+  transform:translateY(-7px);
+  box-shadow:0 14px 30px #08274720;
+}
+.service-image {
+  height:210px;
+  background:linear-gradient(135deg,#d9f4f7,#eaf3fa);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+}
+.service-image img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+.image-placeholder {
+  text-align:center;
+  color:var(--blue);
+  padding:20px;
+}
+.image-placeholder b {
+  display:block;
+  font-size:21px;
+}
+.image-placeholder span {
+  font-size:13px;
+  color:#617c8d;
+}
+.service-content { padding:22px; }
+.service-content h3 {
+  color:var(--navy);
+  font-size:22px;
+  margin-bottom:8px;
+}
+.service-content p {
+  color:#657789;
+  font-size:14px;
+  min-height:65px;
+}
+.service-links {
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-top:18px;
+}
+.small-btn {
+  padding:10px 14px;
+  border-radius:6px;
+  font-size:13px;
+  font-weight:bold;
+}
+.details { background:#e7f5fb; color:#087dbb; }
+.enquire { background:#16b978; color:white; }
+
+.about {
+  background:linear-gradient(120deg,#e8f6fa,#f7fbfd);
+}
+.about-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:35px;
+  align-items:center;
+}
+.about h2 {
+  color:var(--navy);
+  font-size:32px;
+  margin-bottom:15px;
+}
+.about p { color:#526a7b; margin-bottom:12px; }
+.about-points {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+  margin-top:20px;
+}
+.about-point {
+  background:white;
+  padding:15px;
+  border-radius:9px;
+  border-left:4px solid var(--cyan);
+  font-weight:bold;
+  color:var(--navy);
+}
+.about-panel {
+  background:var(--navy);
+  color:white;
+  border-radius:17px;
+  padding:32px;
+}
+.about-panel h3 {
+  color:#70e8e7;
+  font-size:25px;
+  margin-bottom:12px;
+}
+.about-panel p { color:#e2f3f8; }
+
+.contact {
+  background:var(--navy);
+  color:white;
+  text-align:center;
+}
+.contact h2 { font-size:32px; margin-bottom:10px; }
+.contact p { color:#d7eaf3; margin:8px 0; }
+.contact .hero-buttons { justify-content:center; }
+footer {
+  background:#051a30;
+  color:#b9cad6;
+  text-align:center;
+  padding:20px;
+  font-size:13px;
+}
+@media(max-width:800px) {
+  .hero { grid-template-columns:1fr; padding:55px 7%; }
+  .hero-art { min-height:180px; }
+  .services { grid-template-columns:1fr; }
+  .about-grid { grid-template-columns:1fr; }
+}
+@media(max-width:520px) {
+  header { justify-content:center; }
+  nav { justify-content:center; gap:14px; }
+  .brand h1 { font-size:22px; }
+  .trust { grid-template-columns:1fr; }
+  section { padding:48px 6%; }
+  .about-points { grid-template-columns:1fr; }
+}
 </style>
 </head>
+
 <body>
 
 <header>
-  <div class="logo">NR <span>ENTERPRISES</span></div>
+  <div class="brand">
+    <div class="brand-symbol" aria-hidden="true">
+      <span>▤</span><span>▯</span><span>▥</span>
+    </div>
+    <div>
+      <h1>NR ENTERPRISES</h1>
+      <small>AC • REFRIGERATOR • WASHING MACHINE</small>
+    </div>
+  </div>
   <nav>
     <a href="#home">Home</a>
     <a href="#services">Services</a>
@@ -55,67 +326,138 @@ footer{background:#041326;color:#b9c7d8;text-align:center;padding:18px;font-size
   </nav>
 </header>
 
-<div class="hero" id="home">
-  <div class="hero-text">
-    <h1>Expert Home Appliance <span>Repair Services</span></h1>
-    <p>Professional AC, refrigerator and washing machine repair services in Anantapur. Quality service, affordable prices and customer satisfaction.</p>
-    <a class="btn call" href="tel:+919704203345">Call Now</a>
-    <a class="btn whatsapp" href="https://wa.me/919704203345">WhatsApp Us</a>
+<main>
+<section class="hero" id="home">
+  <div>
+    <div class="hero-tag">TRUSTED APPLIANCE SERVICE IN ANANTAPUR</div>
+    <h2>Expert Care for Your <span>Home Appliances</span></h2>
+    <p>Professional repair and maintenance for air conditioners, refrigerators and washing machines. Reliable service backed by more than 30 years of experience.</p>
+    <div class="hero-buttons">
+      <a class="btn btn-call" href="tel:+919704203345">Call Now</a>
+      <a class="btn btn-wa" href="https://wa.me/919704203345?text=Hello%20NR%20Enterprises%2C%20I%20need%20appliance%20repair%20service." target="_blank" rel="noopener">WhatsApp Us</a>
+    </div>
   </div>
-  <div class="hero-art">❄️ 🛠️</div>
+  <div class="hero-art">
+    <div>
+      <strong>NR ENTERPRISES</strong>
+      <span>AC • Refrigerator • Washing Machine</span>
+      <span>REPAIR & SERVICE</span>
+    </div>
+  </div>
+</section>
+
+<div class="trust">
+  <div><strong>30+</strong><span>Years of Experience</span></div>
+  <div><strong>3</strong><span>Appliance Specialities</span></div>
+  <div><strong>24/7</strong><span>Contact Availability</span></div>
 </div>
 
 <section id="services">
-  <h2 class="heading">Our Services</h2>
-  <p class="sub">Select an appliance to explore its repair services.</p>
-  <div class="cards">
+  <div class="section-heading">
+    <h2>Our Repair Services</h2>
+    <p>Choose your appliance to explore the repair works we provide.</p>
+  </div>
 
-    <div class="card">
-      <div class="icon">❄️</div>
-      <h3>Air Conditioner</h3>
-      <p>AC servicing, installation, repair and maintenance.</p>
-      <a class="details" href="service.html?service=ac">View Details</a>
-    </div>
+  <div class="services">
 
-    <div class="card">
-      <div class="icon">🧊</div>
-      <h3>Refrigerator</h3>
-      <p>Refrigerator cooling problems, repairs and servicing.</p>
-      <a class="details" href="service.html?service=fridge">View Details</a>
-    </div>
+    <article class="service-card">
+      <div class="service-image">
+        <img src="images/ac-repair.gif" alt="Air conditioner repair service"
+          onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
+        <div class="image-placeholder" style="display:none">
+          <b>Air Conditioner</b><span>AC repair and maintenance</span>
+        </div>
+      </div>
+      <div class="service-content">
+        <h3>Air Conditioner</h3>
+        <p>AC installation, servicing, gas filling, cooling problems and complete repair solutions.</p>
+        <div class="service-links">
+          <a class="small-btn details" href="service.html?service=ac">View Details</a>
+          <a class="small-btn enquire" href="https://wa.me/919704203345?text=Hello%2C%20I%20need%20AC%20repair%20service." target="_blank" rel="noopener">Enquire</a>
+        </div>
+      </div>
+    </article>
 
-    <div class="card">
-      <div class="icon">🧺</div>
-      <h3>Washing Machine</h3>
-      <p>Washing machine repair, installation and maintenance.</p>
-      <a class="details" href="service.html?service=washer">View Details</a>
-    </div>
+    <article class="service-card">
+      <div class="service-image">
+        <img src="images/fridge-repair.gif" alt="Refrigerator repair service"
+          onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
+        <div class="image-placeholder" style="display:none">
+          <b>Refrigerator</b><span>Fridge repair and maintenance</span>
+        </div>
+      </div>
+      <div class="service-content">
+        <h3>Refrigerator</h3>
+        <p>Cooling issues, compressor problems, gas charging, water leakage and refrigerator repairs.</p>
+        <div class="service-links">
+          <a class="small-btn details" href="service.html?service=fridge">View Details</a>
+          <a class="small-btn enquire" href="https://wa.me/919704203345?text=Hello%2C%20I%20need%20refrigerator%20repair%20service." target="_blank" rel="noopener">Enquire</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="service-card">
+      <div class="service-image">
+        <img src="images/washer-repair.gif" alt="Washing machine repair service"
+          onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
+        <div class="image-placeholder" style="display:none">
+          <b>Washing Machine</b><span>Washer repair and maintenance</span>
+        </div>
+      </div>
+      <div class="service-content">
+        <h3>Washing Machine</h3>
+        <p>Automatic and semi-automatic machine repair, drainage, spinning and electrical problems.</p>
+        <div class="service-links">
+          <a class="small-btn details" href="service.html?service=washer">View Details</a>
+          <a class="small-btn enquire" href="https://wa.me/919704203345?text=Hello%2C%20I%20need%20washing%20machine%20repair%20service." target="_blank" rel="noopener">Enquire</a>
+        </div>
+      </div>
+    </article>
 
   </div>
 </section>
 
 <section class="about" id="about">
-  <h2 class="heading">About NR Enterprises</h2>
-  <p><strong>Proprietor: Nalband Rizwan</strong></p>
-  <p>Bringing over <strong>30+ years of experience</strong> in appliance repair services. Recognised with a Best AC Service award from Godrej.</p>
-  <div class="features">
-    <div class="feature">🏆 Godrej Award Recognition</div>
-    <div class="feature">🛠️ 30+ Years Experience</div>
-    <div class="feature">💰 Affordable Service</div>
+  <div class="about-grid">
+    <div>
+      <h2>Experience You Can Trust</h2>
+      <p>NR Enterprises is dedicated to providing dependable appliance repair services in Anantapur.</p>
+      <p>Our proprietor, Nalband Rizwan, brings over 30 years of experience in appliance servicing and repair.</p>
+      <div class="about-points">
+        <div class="about-point">30+ Years Experience</div>
+        <div class="about-point">Godrej Award Recognition</div>
+        <div class="about-point">Expert Technicians</div>
+        <div class="about-point">Customer-focused Service</div>
+      </div>
+    </div>
+    <div class="about-panel">
+      <h3>Quality Service. Reliable Support.</h3>
+      <p>Recognised for AC service by Godrej. We aim to provide professional repair solutions and dependable customer support.</p>
+      <p><strong>Proprietor:</strong> Nalband Rizwan</p>
+      <p><strong>Service Area:</strong> Anantapur</p>
+    </div>
   </div>
 </section>
 
 <section class="contact" id="contact">
-  <h2>Contact Us</h2>
-  <p>📍 Chinmaya Nagar 4th Cross, JNTU Road, Anantapur</p>
-  <p>📞 +91 9704203345</p>
-  <a class="btn call" href="tel:+919704203345">Call Now</a>
-  <a class="btn whatsapp" href="https://wa.me/919704203345">WhatsApp Now</a>
+  <h2>Need Appliance Repair?</h2>
+  <p>Contact NR Enterprises for AC, refrigerator and washing machine services.</p>
+  <p><strong>Phone:</strong> +91 9704203345</p>
+  <p><strong>Address:</strong> Chinmaya Nagar 4th Cross, JNTU Road, Anantapur.</p>
+  <div class="hero-buttons">
+    <a class="btn btn-call" href="tel:+919704203345">Call +91 9704203345</a>
+    <a class="btn btn-wa" href="https://wa.me/919704203345?text=Hello%20NR%20Enterprises" target="_blank" rel="noopener">Chat on WhatsApp</a>
+  </div>
 </section>
+</main>
 
 <footer>
-  © 2026 NR Enterprises. All Rights Reserved.
+  © <span id="year"></span> NR Enterprises. All Rights Reserved.
+  <br>Professional Appliance Repair Services • Anantapur
 </footer>
 
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
 </body>
 </html>
